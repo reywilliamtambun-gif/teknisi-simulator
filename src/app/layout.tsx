@@ -19,7 +19,7 @@ export const metadata: Metadata = {
   keywords: ["Teknisi Simulator", "Instalasi Listrik", "MCB", "ELCB", "Grounding", "Media Pembelajaran", "Elektronika"],
   authors: [{ name: "PT Listrik Jaya" }],
   icons: {
-    icon: "https://z-cdn.chatglm.cn/z-ai/static/logo.svg",
+    icon: "/favicon.png",
   },
   openGraph: {
     title: "Teknisi Simulator",
